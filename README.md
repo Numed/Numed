@@ -4,12 +4,12 @@
 
 Sole developer scaling a marketplace from 800K to 6.8M+ listings, with 60,000+ new ones a day.
 
-- Search 4x faster (25s to 6s) with PostgreSQL full-text search and cursor pagination
+- Search 4x faster with PostgreSQL full-text search and cursor pagination
 - Load-tested to 5,000 virtual users with no slowdown after tuning PostgreSQL and Nginx
 - Built a self-serve admin panel for 10,000+ users end to end
 - Built my own Claude Code agent workflow (subagents, MCP, AI review) that ships routine tickets 4x faster
 
-**Stack:** Node.js · NestJS · PostgreSQL · Redis · MongoDB · Prisma · TypeORM · TypeScript · React · Next.js · Docker · AWS
+**Stack:** Node.js · NestJS · PostgreSQL · Redis · MongoDB · Prisma · TypeORM · TypeScript · React · Next.js · Docker
 
 Most of my commercial work lives in private repositories. The pinned projects below are my own.
 
