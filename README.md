@@ -2,7 +2,7 @@
 
 **Senior Full Stack Engineer** · Node.js, NestJS, PostgreSQL, React, TypeScript · Prague (CET), remote
 
-Solo-built and scaled a marketplace with 2.5M+ listings and 20,000+ new ones a day.
+Sole developer scaling a marketplace from 800K to 6.8M+ listings, with 60,000+ new ones a day.
 
 - Search 4x faster (25s to 6s) with PostgreSQL full-text search and cursor pagination
 - Load-tested to 5,000 virtual users with no slowdown after tuning PostgreSQL and Nginx
