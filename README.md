@@ -6,11 +6,10 @@ Solo-built and scaled a marketplace with 2.5M+ listings and 20,000+ new ones a d
 
 - Search 4x faster (25s to 6s) with PostgreSQL full-text search and cursor pagination
 - Load-tested to 5,000 virtual users with no slowdown after tuning PostgreSQL and Nginx
-- Connected services through Kafka, so events survive a failing consumer
-- Built a self-serve admin panel for 10,000+ users from scratch
-- Shipped a RAG-based AI assistant to production, plus a Claude Code agent workflow that ships routine tickets 4x faster
+- Built a self-serve admin panel for 10,000+ users end to end
+- Built my own Claude Code agent workflow (subagents, MCP, AI review) that ships routine tickets 4x faster
 
-**Stack:** Node.js · NestJS · PostgreSQL · Redis · Kafka · MongoDB · Prisma · TypeORM · TypeScript · React · Next.js · Docker · AWS
+**Stack:** Node.js · NestJS · PostgreSQL · Redis · MongoDB · Prisma · TypeORM · TypeScript · React · Next.js · Docker · AWS
 
 Most of my commercial work lives in private repositories. The pinned projects below are my own.
 
