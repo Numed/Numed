@@ -1,16 +1,19 @@
-## Eugene Rushinets
+# Eugene Rushinets
 
-Senior Full Stack - React, Next.js, TypeScript, Node.js, PostgreSQL
+**Senior Full Stack Engineer** · Node.js, NestJS, PostgreSQL, React, TypeScript · Prague (CET), remote
 
-- Sole developer of a marketplace with 2.5M+ listings: search time cut to 4х
-- Shipped a RAG-based AI assistant to production
-- Built an agent workflow on Claude Code that made routine tickets 4x faster to ship
+Solo-built and scaled a marketplace with 2.5M+ listings and 20,000+ new ones a day.
 
-Most of my commercial work lives in private repositories. Pinned below are my own projects.
+- Search 4x faster (25s to 6s) with PostgreSQL full-text search and cursor pagination
+- Load-tested to 5,000 virtual users with no slowdown after tuning PostgreSQL and Nginx
+- Connected services through Kafka, so events survive a failing consumer
+- Built a self-serve admin panel for 10,000+ users from scratch
+- Shipped a RAG-based AI assistant to production, plus a Claude Code agent workflow that ships routine tickets 4x faster
 
-Open to frontend and full-stack roles, remote within the EU.
+**Stack:** Node.js · NestJS · PostgreSQL · Redis · Kafka · MongoDB · Prisma · TypeORM · TypeScript · React · Next.js · Docker · AWS
 
-https://linkedin.com/in/nummxd | eugene.ruschinets@gmail.com
+Most of my commercial work lives in private repositories. The pinned projects below are my own.
 
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=numed&theme=dark&hide_border=false)<br/>
+Open to full stack roles, remote within the EU.
+
+[LinkedIn](https://www.linkedin.com/in/nummxd/) · [eugene.ruschinets@gmail.com](mailto:eugene.ruschinets@gmail.com)
