@@ -16,3 +16,6 @@ Most of my commercial work lives in private repositories. The pinned projects be
 Open to full stack roles, remote within the EU.
 
 [LinkedIn](https://www.linkedin.com/in/nummxd/) · [eugene.ruschinets@gmail.com](mailto:eugene.ruschinets@gmail.com)
+
+###
+[![GitHub Streak](https://streak-stats.demolab.com?user=Numed&theme=dark&hide_border=false&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
