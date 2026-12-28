@@ -1,6 +1,6 @@
 # Eugene Rushinets
 
-**Senior Full Stack Engineer** · Node.js, NestJS, PostgreSQL, React, TypeScript · Prague (CET), remote
+**Full Stack Engineer** · Node.js, NestJS, PostgreSQL, React, TypeScript · Prague (CET), remote
 
 Sole developer scaling a marketplace from 800K to 6.8M+ listings, with 60,000+ new ones a day.
 
